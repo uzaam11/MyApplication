@@ -1,124 +1,51 @@
-# Android Login App - Developer Guide
+**MyApplication**
+Overview
 
-This repository provides a complete technical overview and implementation details for the **Android Login App**.  
-It helps students/developers understand the project structure, environmental setup, and functionality.
+This is a basic Android app built using Java and Android Studio. It demonstrates a simple login flow with navigation to a home screen, including support for reset/forgot password functionality.
 
----
+**Features**
 
-## Overview
+1-Login Page
 
-This Android application demonstrates:
-- Basic **UI design** using XML layouts
-- Handling **user input** through EditText
-- Button **event handling** in Java
-- Displaying **Toast** messages and **TextView updates**
+2-Users can enter their username and password to log in.
 
----
+3-Basic validation checks are implemented.
 
-## Project Setup
+4-Reset / Forgot Password
 
-Follow these steps to clone and open the project in **Android Studio**:
+5-Provides a way for users to reset their password if forgotten.
 
-### 1 Clone the Repository
-```bash
-git clone https://github.com/Azzzhar7/android-login-app.git
-cd android-login-app
-```
+6-Redirects users to a reset screen.
 
-### 2 Open in Android Studio
-1. Launch **Android Studio**  
-2. Click **File → Open**  
-3. Select the cloned project folder  
-4. Wait for **Gradle build** and **sync** to complete automatically  
-   *(If prompted, click **Sync Now** or **Build → Rebuild Project**)*
+7-Home Screen
 
-### 3 Run the App
-1. Connect a physical device or start an **Android Emulator**  
-2. Click the **Run ▶️** button  
-3. The app will install and launch automatically  
+8-Displays a welcome message to the logged-in user.
 
----
+9-Simple and clean interface.
 
-## Gradle Configuration (for reference)
-The following key settings are already defined in the `build.gradle (Module: app)` file:
+10-Welcome Message
 
-- **compileSdk:** 36  
-- **minSdk:** 24  
-- **targetSdk:** 36  
-- **Java version:** 11  
+11-Shows a friendly greeting on the home screen (🎉 Welcome to Home Page!).
 
-No manual changes are needed.
+**Navigation Flow**
 
----
+App Launch → Login Page
 
-## Alternatively Create a New Project
+User is prompted to enter credentials.
 
-Follow these steps to use it's code for your existing/new android project in **Android Studio**:
+Login Successful → Home Screen
 
-### 1 Create a New Project
-1. Open **Android Studio**
-2. Select **New Project → Empty Activity**
-3. Set:
-   - Name: `MyApplication`
-   - Package name: `com.example.myapplication`
-   - Language: **Java**
-   - Minimum SDK: **API 24: Android 7.0 (Nougat)** or higher
-4. Click **Finish**
+Displays the welcome message.
 
----
+Forgot Password → Reset Screen
 
-### 2 Add New Activity Layout and Java Class Files
-1. Replace the default `activity_main.xml` layout with your custom login UI design.  
-   - Add input fields for **username** and **password**  
-   - Add **Login** and **Reset** buttons  
-   - Add a **TextView** to show output messages  
+Allows users to reset their password and return to login.
 
-2. In `MainActivity.java`, implement:
-   - `onCreate()` method to handle layout setup and button listeners  
-   - `login(View v)` method for validating inputs and showing messages  
-   - A **Reset** button to clear fields and display a Toast message  
 
----
+**How to Run**
 
-### 3 Add Drawable Resources
-- Place your logo image inside `app/src/main/res/drawable/`  
-- Example file name: `logo.png`  
+Open the project in Android Studio.
 
----
+Build the project (Build > Rebuild Project).
 
-### 4 Run the App
-1. Click **Run ▶️** in Android Studio  
-2. Enter any username and password  
-3. Click **Login** or **Reset**  
-4. Observe the Toast and TextView messages  
-
----
-
-## Developer Notes
-- Use **Toast** for short notifications  
-- Use **TextView** for output messages  
-- Validate user input to prevent empty fields  
-- Add database or Firebase authentication later for production use  
-- Use **Material Design components** for modern UI styling  
-
----
-
-## Git Setup
-
-Run the following commands to initialize and push this project to your GitHub repository:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/your-username/android-login-app.git
-git push -u origin main
-```
-
----
-
-## **Contact**
-**Author:** Muhammad Azhar  
-- *Email: [muhammadazhar@uaar.edu.pk](mailto:muhammadazhar@uaar.edu.pk)*  
-- *LinkedIn: [https://www.linkedin.com/in/azzzhar7/](https://www.linkedin.com/in/azzzhar7/)*
+Run the app on an emulator or connected Android device.
